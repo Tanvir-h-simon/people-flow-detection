@@ -25,7 +25,7 @@ ret, frame = cap.read()
 if not ret:
     print("Error: could not read frame")
     exit()
-print(frame.shape) # (width, height, channels)
+print(frame.shape) # (height, width, channels)
 
 cv2.imwrite("outputs/reference_frame.jpg", frame)
 print("Saved reference frame")
